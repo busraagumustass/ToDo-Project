@@ -1,0 +1,70 @@
+/* Renklerin tek kaynağı. Metin renkleri kendi zemininde en az 4,5:1 kontrast sağlar. */
+:root {
+  color-scheme: light;
+  --bg: #f4f6f8;
+  --surface: #fff;
+  --card: #fff;
+  --sidebar: #f8fafb;
+  --field: #fff;
+  --border: #e4eaed;
+  --field-border: #dde5e9;
+  --text: #17212b;
+  --heading: #17324d;
+  --muted: #5f6c76;
+  --accent: #c23c31;
+  --accent-hover: #a93127;
+  --on-accent: #fff;
+  --focus: #17324d;
+  --success-bg: #edf7f3;
+  --success: #2b6b53;
+  --warning-bg: #fff4df;
+  --warning: #85560f;
+  --danger-bg: #fff0ee;
+  --danger: #b3382d;
+  --danger-border: #f1deda;
+  --tag-bg: #eef3f6;
+  --tag: #526370;
+  --check-border: #7f8e98;
+  --check: #2b7a5f;
+  --on-check: #fff;
+  --segment: #fff;
+  --ring: #e85d52;
+  --ring-track: #edf1f2;
+  --toast-bg: #17324d;
+  --toast: #fff;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1e2935;
+  --surface: #293643;
+  --card: #303d4b;
+  --sidebar: #242f3b;
+  --field: #202c38;
+  --border: #465665;
+  --field-border: #536273;
+  --text: #f2f5f8;
+  --heading: #f2f5f8;
+  --muted: #bdc8d3;
+  --accent: #70d8ba;
+  --accent-hover: #8be5cb;
+  --on-accent: #18372f;
+  --focus: #70d8ba;
+  --success-bg: #254b42;
+  --success: #a9f0d9;
+  --warning-bg: #544629;
+  --warning: #f3d990;
+  --danger-bg: #563536;
+  --danger: #ffc0b7;
+  --danger-border: #735052;
+  --tag-bg: #3c5360;
+  --tag: #d1e5e5;
+  --check-border: #8fa0b0;
+  --check: #70d8ba;
+  --on-check: #18372f;
+  --segment: #425365;
+  --ring: #70d8ba;
+  --ring-track: #465665;
+  --toast-bg: #f2f5f8;
+  --toast: #17212b;
+}
